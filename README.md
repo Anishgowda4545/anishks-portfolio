@@ -39,9 +39,9 @@ This repository may include:
 ## 📞 Contact
 If you want to collaborate or connect:
 
-- **LinkedIn:** *Your custom link* (Tell me which one you choose & I’ll update it!)  
+- **LinkedIn:** www.linkedin.com/in/anish-ks
 - **GitHub:** https://github.com/anishks  
-- **Email:** *(add if you want)*  
+- **Email:** anishgowda4545@gmail.com
 
 ---
 
